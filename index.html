@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditya Mukherjee - Portfolio</title>
+  <link href="src/output.css" rel="stylesheet">
+  <link rel="stylesheet" href="src/cssani.css">
+  
+  <style>
+    /* --- Navigation Bar Custom Styles --- */
+    .navbar {
+        position: absolute; /* Keeps it overlaying the hero image */
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 50; 
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.5rem 3rem;
+
+        /* GLASSMORPHISM EFFECT START */
+        background: rgba(0, 0, 0, 0.3); /* Low opacity black background */
+        backdrop-filter: blur(15px);     /* This blurs the content behind the nav */
+        -webkit-backdrop-filter: blur(15px); /* Safari support */
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05); 
+        margin-top: 15px;
+        border-radius: 50px;
+        /* Very subtle white border */
+        /* GLASSMORPHISM EFFECT END */
+    }
+
+    /* Left Section: Logo & Name */
+    .logo-container {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .logo-icon {
+        width: 40px;
+        height: 40px;
+        /* background-color: #bf2020; */
+        border-radius: 10px;
+        box-shadow: 0 4px 20px rgba(219, 215, 215, 0.4); 
+    }
+    .logo-icon img{
+
+      border-radius: 10px;
+    }
+
+    .logo-text {
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: #fff;
+        letter-spacing: -0.5px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    /* Center Section: Navigation Links */
+    .nav-links {
+        display: none; 
+    }
+    
+    @media (min-width: 768px) {
+        .nav-links {
+            display: flex;
+            gap: 40px;
+        }
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: #e0e0e0;
+        font-size: 1rem;
+        font-weight: 500;
+        transition: all 0.3s ease;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        position: relative;
+    }
+
+    .nav-links a:hover {
+        color: #fff;
+        text-shadow: 0 0 10px rgba(255,255,255,0.5);
+    }
+
+    /* Right Section: Social Icons */
+    .social-icons-nav {
+        display: flex;
+        gap: 12px;
+    }
+
+    .icon-btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 40px;
+        height: 40px;
+        /* Adjusted button background to blend better with glass header */
+        background-color: rgba(255, 255, 255, 0.1); 
+        border-radius: 8px;
+        text-decoration: none;
+        transition: background-color 0.3s ease;
+        backdrop-filter: blur(5px);
+    }
+    .icon-btn .what{
+      filter: invert();
+    }
+
+    .icon-btn:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .icon-btn svg {
+        width: 20px;
+        height: 20px;
+        stroke: #f5d0d0;
+        stroke-width: 2;
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+    }
+  </style>
+</head>
+
+<body class="bg-black text-gray-300 font-sans">
+
+  <nav class="navbar animate-fade-in">
+    <div class="logo-container">
+        <div class="logo-icon"><img src="profile pic/profile.jpeg" alt="" srcset=""></div>
+        <span class="logo-text">Aditya</span>
+    </div>
+
+    <div class="nav-links">
+      <a href="#skills">Skills</a>
+      <a href="#certificates">Certificate</a>
+        <a href="#projects">Project</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div class="social-icons-nav">
+        <a href="https://github.com/adityamukherjee339" target="_blank" class="icon-btn" aria-label="GitHub">
+           <img class="what" src="icons/github.svg" alt="" srcset="">
+        </a>
+        
+        <a href="https://www.instagram.com/heyy_.aditya_?igsh=MjNhMDBpcGp6dXg4" target="_blank" class="icon-btn" aria-label="Instagram">
+           <img class="what" src="icons/instagram.svg" alt="" srcset="">
+        </a>
+        
+        <a href="https://www.linkedin.com/in/aditya-mukherjee-2329b337b" target="_blank" class="icon-btn" aria-label="LinkedIn">
+            <img class="what" src="icons/linkedin.svg" alt="" srcset="">
+        </a>
+    </div>
+  </nav>
+
+  <section class="min-h-screen flex items-center justify-center px-4 py-16 relative overflow-hidden animate-fade-in">
+    <img src="animation/WhatsApp Image 2026-02-12 at 8.47.21 PM.jpeg" alt="Background Image" class="ani absolute inset-0 w-full h-full object-cover z-0">
+    <div class="absolute inset-0 bg-black bg-opacity-50 z-10"></div>
+    <div class="text-center animate-fade-in relative z-20 pt-20"> 
+      <h1 class="text-4xl md:text-6xl font-bold text-white mb-4 breathing-glow">Aditya Mukherjee</h1>
+      <p class="text-lg md:text-xl text-gray-400 mb-4">Hard-working coder and college student</p>
+      <p class="text-base md:text-lg text-gray-500 mb-8">Currently pursuing CSE Specialization in AI from IIMT College of Engineering</p>
+      <div class="w-24 h-1 bg-gray-400 mx-auto"></div>
+    </div>
+  </section>
+
+  <section id="skills" class="py-16 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-white text-center mb-12 animate-fade-in rgb-glow">Skills</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">Python</h3>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">HTML</h3>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">CSS</h3>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">TailwindCSS</h3>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">JavaScript</h3>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">NodeJS</h3>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">Git</h3>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">MongoDB</h3>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">Cyber Security</h3>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">Vibe Coding</h3>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">Prompt Engineering</h3>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">Python for Data Science, AI & Development</h3>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">Genrative AI</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 px-4 bg-gray-900">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-white text-center mb-12 animate-fade-in rgb-glow">Qualities</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">Great Leader</h3>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">Discipline</h3>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-xl font-semibold text-white">Focused toward work</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="py-16 px-4 bg-gray-900">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-white text-center mb-12 animate-fade-in rgb-glow">Projects</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-gray-800 p-8 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-2xl font-semibold text-white mb-4">Netflix Clone</h3>
+          <p class="text-gray-400 mb-4">A clone of the Netflix streaming platform built with modern web technologies.</p>
+          <a href="#" class="text-gray-300 hover:text-white underline">View Project</a>
+        </div>
+        <div class="bg-gray-800 p-8 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <h3 class="text-2xl font-semibold text-white mb-4">Spotify Clone</h3>
+          <p class="text-gray-400 mb-4">A music streaming app clone inspired by Spotify, featuring playlists and audio controls.</p>
+          <a href="#" class="text-gray-300 hover:text-white underline">View Project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificates" class="py-16 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-white text-center mb-12 animate-fade-in rgb-glow">Certificates</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <a href="certificate/1000033454.jpeg" target="_blank" rel="noopener noreferrer">
+            <img src="certificate/1000033454.jpeg" alt="Coding & Development Certificate" class="w-full max-h-48 object-contain rounded mb-4 cursor-pointer">
+          </a>
+          <h3 class="text-xl font-semibold text-white">Coding & Development</h3>
+          <p class="text-gray-400">From Deloitte</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <a href="certificate/1000033457.jpeg" target="_blank" rel="noopener noreferrer">
+            <img src="certificate/1000033457.jpeg" alt="Data Analysis Certificate" class="w-full max-h-48 object-contain rounded mb-4 cursor-pointer">
+          </a>
+          <h3 class="text-xl font-semibold text-white">Data Analysis</h3>
+          <p class="text-gray-400">From Deloitte</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <a href="certificate/1000033459.jpeg" target="_blank" rel="noopener noreferrer">
+            <img src="certificate/1000033459.jpeg" alt="Cyber Security Certificate" class="w-full max-h-48 object-contain rounded mb-4 cursor-pointer">
+          </a>
+          <h3 class="text-xl font-semibold text-white">Cyber Security</h3>
+          <p class="text-gray-400">From Deloitte</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <a  href="certificate/1000033461.jpeg" target="_blank" rel="noopener noreferrer">
+            <img src="certificate/1000033461.jpeg" alt="GenAI Powered Data Analytic Certificate" class="w-full max-h-48 object-contain rounded mb-4 cursor-pointer">
+          </a>
+          <h3 class="text-xl font-semibold text-white">GenAI Powered Data Analytic</h3>
+          <p class="text-gray-400">From TATA</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <a href="certificate/1000033463.jpeg" target="_blank" rel="noopener noreferrer">
+            <img src="certificate/1000033463.jpeg" alt="Professional Networking Certificate" class="w-full max-h-48 object-contain rounded mb-4 cursor-pointer">
+          </a>
+          <h3 class="text-xl font-semibold text-white">Professional Networking</h3>
+          <p class="text-gray-400">From HP Life & HP Foundation</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <a href="certificate/Google Cloudjpeg.jpeg" target="_blank" rel="noopener noreferrer">
+            <img src="certificate/Google Cloudjpeg.jpeg" alt="Professional Networking Certificate" class="w-full max-h-48 object-contain rounded mb-4 cursor-pointer">
+          </a>
+          <h3 class="text-xl font-semibold text-white">Introduction To Genrative AI</h3>
+          <p class="text-gray-400">From Google Cloud</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <a href="certificate/IBM.jpeg" target="_blank" rel="noopener noreferrer">
+            <img src="certificate/IBM.jpeg" alt="Professional Networking Certificate" class="w-full max-h-48 object-contain rounded mb-4 cursor-pointer">
+          </a>
+          <h3 class="text-xl font-semibold text-white">Python for Data Science, AI & Development</h3>
+          <p class="text-gray-400">From IBM</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg border border-gray-600 hover:scale-105 hover:shadow-lg transition-all duration-300 animate-fade-in">
+          <a href="certificate/Google.jpeg" target="_blank" rel="noopener noreferrer">
+            <img src="certificate/Google.jpeg" alt="Professional Networking Certificate" class="w-full max-h-48 object-contain rounded mb-4 cursor-pointer">
+          </a>
+          <h3 class="text-xl font-semibold text-white">Data Analysis</h3>
+          <p class="text-gray-400">From Google</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-16 px-4 bg-gray-900">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-12 animate-fade-in">Contact</h2>
+      <div class="space-y-4 mb-8">
+        <p class="text-lg"><span class="font-semibold">Phone:</span> 9389435790</p>
+        <p class="text-lg"><span class="font-semibold">Email:</span> adityamukheerjee072@gmail.com</p>
+      </div>
+      <div class="flex justify-center space-x-6">
+        <a href="https://github.com/adityamukherjee339" class="text-gray-300 hover:text-white hover:scale-110 transition-all duration-300" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.instagram.com/heyy_.aditya_?igsh=MjNhMDBpcGp6dXg4" class="text-gray-300 hover:text-white hover:scale-110 transition-all duration-300" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.linkedin.com/in/aditya-mukherjee-2329b337b" class="text-gray-300 hover:text-white hover:scale-110 transition-all duration-300" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://wa.me/+919389435790?text=Hey!!" class="text-gray-300 hover:text-white hover:scale-110 transition-all duration-300" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-8 px-4 bg-black border-t border-gray-600">
+    <div class="max-w-4xl mx-auto text-center">
+      <p class="text-gray-400">&copy; 2023 Aditya Mukherjee. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
