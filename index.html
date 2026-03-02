@@ -97,7 +97,7 @@
       backdrop-filter: blur(20px);
       border-radius: 50px;
       box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5), 0 0 1px rgba(0, 212, 255, 0.3);
-      
+
 
       /* GLASSMORPHISM EFFECT START */
       /* background: rgba(0, 0, 0, 0.3); */
@@ -1136,26 +1136,7 @@
       }
 
       /* Transform the hidden nav-links into a side drawer */
-      .nav-links {
-        position: fixed;
-        top: 0;
-        right: -100%;
-        /* Hidden off-screen by default */
-        width: 65%;
-        max-width: 300px;
-        height: 100vh;
-        background: rgba(3, 3, 20, 0.95);
-        backdrop-filter: blur(20px);
-        -webkit-backdrop-filter: blur(20px);
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        border-left: 1px solid var(--glass-border);
-        transition: right 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-        z-index: 1000;
-        gap: 2rem;
-      }
+
 
       /* Class added by JavaScript to slide the menu in */
       .nav-links.active {
